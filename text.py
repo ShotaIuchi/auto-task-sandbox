@@ -2,7 +2,10 @@
 
 
 def word_count(text: str) -> int:
-    """The number of words in `text`."""
-    if not text:
-        return 0
-    return len(text.split(" "))
+    """The number of words in `text`.
+
+    Words are separated by runs of whitespace of any kind (spaces, tabs,
+    newlines, and other Unicode whitespace). Leading and trailing whitespace
+    is not counted, so an empty or whitespace-only `text` has no words.
+    """
+    return len(text.split())
